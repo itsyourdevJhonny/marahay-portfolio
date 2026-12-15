@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projects - Jhon Lee Marahay | 3D Artist</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap nav">
+        <a class="logo" href="index.html"
+          ><b>JM</b> JHON LEE MARAHAY
+          <span style="color: #9aa3b8; font-weight: 600">- 3D ARTIST</span></a
+        >
+        <nav class="navlinks">
+          <a href="index.html" class="NAV_HOME">Home</a
+          ><a href="projects.html" class="active">Projects</a
+          ><a href="index.html#process">Process</a
+          ><a href="index.html#about">About</a
+          ><a href="index.html#experience">Experience</a
+          ><a href="index.html#contact">Contact</a>
+        </nav>
+        <a class="btn" href="projects.html"
+          ><i class="fa-solid fa-folder-open"></i> View Work</a
+        >
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="section">
+        <div class="eyebrow">PROJECTS - FULL PORTFOLIO</div>
+        <h1>Work, with breakdowns.</h1>
+        <p class="lead">
+          Every project below is presented the way a studio reviews it: what it
+          is, what I did, how it was built, and what to check. Use the tabs to
+          filter.
+        </p>
+        <div class="tabs">
+          <button class="tab active" onclick="showTab('characters', this)">
+            <i class="fa-solid fa-person"></i> Characters
+          </button>
+          <button class="tab" onclick="showTab('environment', this)">
+            <i class="fa-solid fa-mountain-city"></i> Environment
+          </button>
+          <button class="tab" onclick="showTab('rigging', this)">
+            <i class="fa-solid fa-bone"></i> Rigging
+          </button>
+          <button class="tab" onclick="showTab('assets', this)">
+            <i class="fa-solid fa-cube"></i> Assets
+          </button>
+          <button class="tab" onclick="showTab('compositing', this)">
+            <i class="fa-solid fa-layer-group"></i> Compositing
+          </button>
+          <button class="tab" onclick="showTab('capstone', this)">
+            <i class="fa-solid fa-film"></i> Capstone Project
+          </button>
+        </div>
+        <p class="meta" id="project-count">3 projects in this category</p>
+
+        <div id="characters" class="panel active">
+          <div class="grid3">
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/characters/deer-side.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Deer - Modeling & Rigging Final</h3>
+              <p>
+                Quadruped character modeled in Blender 5.0.1 for Modeling and
+                Rigging finals.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/characters/bust.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Worker Bust - Sculpt Study</h3>
+              <p>
+                Sculpted bust study focusing on head, neck, and torso forms,
+                with hard-hat prop.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/characters/anatomy-study.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Human Anatomy Study</h3>
+              <p>
+                Full-body anatomy model. Focus: muscle groups, proportions, and
+                clean forms for rigging.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/characters/humanoid-final.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Humanoid Final - Stylized Character</h3>
+              <p>
+                Stylized humanoid character, full outfit and boots. Built for Rigify rigging.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="environment" class="panel">
+          <div class="grid3">
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/environment/gas-station.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Abandoned Gas Station - Night Environment</h3>
+              <p>
+                Overgrown, post-apocalyptic gas station. Set dressing,
+                overgrowth, and moody night lighting. Focus: storytelling
+                through props, tires, barrels, cones, vines, signage.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/environment/office-interior.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Office Interior - Lighting Study</h3>
+              <p>
+                Interior environment with desks, chairs, monitors, and warm
+                practical lighting. Focus: scale, composition, and believable
+                interior light.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/environment/school-building.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Teacher Education Building - Capstone Environment</h3>
+              <p>
+                Exterior building for capstone. Blockout, balconies, windows,
+                and materials in Blender 5.0.1.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/environment/torii-gate.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Torii Gate & Shrine - Exterior Environment</h3>
+              <p>
+                Japanese shrine environment. Red torii as hero focal point,
+                stone steps, lanterns, and foliage framing the shot.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/environment/church.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Stone Church - Exterior Environment</h3>
+              <p>
+                Stone church on a grassy hill. Focus: architecture, stone / wood
+                / tile materials, and daylight exterior lighting.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="rigging" class="panel">
+          <div class="grid3">
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/rigging/humanoid-rig.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Humanoid Rig - T-Pose, Full Controls</h3>
+              <p>
+                Humanoid_Final rig in Blender 5.0.1, Pose Mode. Full body
+                controls, FK/IK, and facial controls including Mouth_Open_Wide.
+                Built for Modeling & Rigging finals.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/rigging/quadruped-rig.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Quadruped Rig - Dragon / Creature</h3>
+              <p>
+                Quadruped_Model rig with full spine, legs, neck, tail, and jaw
+                controls. Shows the rig can handle non-humanoid anatomy, not
+                just a human.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/rigging/bendy-arm.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Bendy / Stretchy Bone - Arm Constraint</h3>
+              <p>
+                Stretch To constraint on Tay's arm (Bone.005.L → Bone.006.L).
+                Bendy, stretchy deformation for cartoony squash-and-stretch,
+                with Volume Variation and Influence controls.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="assets" class="panel">
+          <div class="grid3">
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/assets/valve.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Industrial Valve - Hard-Surface Prop</h3>
+              <p>
+                Hard-surface prop with wheel, bolts, flanges, and pipe body.
+                Focus: mechanical forms, bevels, and believable metal parts.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/assets/industrial-fan.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Industrial Fan - Hard-Surface Prop</h3>
+              <p>
+                Floor fan with cage, blades, housing, and tubular stand. Focus:
+                repeating forms, thin geometry, and clean silhouette.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/assets/fire-extinguisher.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Fire Extinguisher - Hard-Surface Prop</h3>
+              <p>
+                Everyday prop with body, hose, handle, and nozzle. Focus:
+                cylinder forms, proportions, and real-world readability.
+              </p>
+            </div>
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/assets/tire-texture.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>Off-Road Tire - Texture & Mapping</h3>
+              <p>
+                Texture and Mapping MCO. Tire from the Abandoned Gas Station
+                scene, with Principled BSDF + Color Ramp + Bump shader nodes in
+                Blender 5.0.1. Shows the material work behind the environment,
+                not just the model.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="compositing" class="panel">
+          <div class="grid3">
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/compositing/film-noir.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>01 - Film Noir</h3>
+              <p>
+                Low-key, high-contrast lighting. Deep shadows, single key light,
+                moody cinematic feel. Focus: how little light you need to sell a
+                face.
+              </p>
+              <p>
+                <b>Role:</b> Lighting / Compositing Artist<br /><b>Tools:</b>
+                Blender, Cycles, Compositor<br /><b>Deliverables:</b> Lighting
+                setup, final grade
+              </p>
+            </div>
+
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/compositing/soft-lighting.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>02 - Soft Lighting</h3>
+              <p>
+                Soft, warm, diffused light. Even fill, gentle shadows, clean
+                skin tones. Focus: flattering, commercial-style lighting.
+              </p>
+              <p>
+                <b>Role:</b> Lighting / Compositing Artist<br /><b>Tools:</b>
+                Blender, Cycles, Compositor<br /><b>Deliverables:</b> Lighting
+                setup, final grade
+              </p>
+            </div>
+
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/compositing/rembrandt.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>03 - Rembrandt Lighting</h3>
+              <p>
+                Classic Rembrandt triangle on the cheek. 45° key light, dramatic
+                falloff. Focus: portrait lighting used in film and photography.
+              </p>
+              <p>
+                <b>Role:</b> Lighting / Compositing Artist<br /><b>Tools:</b>
+                Blender, Cycles, Compositor<br /><b>Deliverables:</b> Lighting
+                setup, final grade
+              </p>
+            </div>
+
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/compositing/butterfly.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>04 - Butterfly / Paramount Lighting</h3>
+              <p>
+                Key light directly in front and above. Symmetrical shadow under
+                the nose - classic beauty / glamour lighting.
+              </p>
+              <p>
+                <b>Role:</b> Lighting / Compositing Artist<br /><b>Tools:</b>
+                Blender, Cycles, Compositor<br /><b>Deliverables:</b> Lighting
+                setup, final grade
+              </p>
+            </div>
+
+            <div class="card project-card">
+              <div class="img" style="padding: 0; overflow: hidden">
+                <img
+                  src="images/compositing/badger.png"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                />
+              </div>
+              <h3>05 - Badger Lighting</h3>
+              <p>
+                Warm top light with strong side falloff. One side lit, one side
+                in shadow - shows control of contrast and color temperature.
+              </p>
+              <p>
+                <b>Role:</b> Lighting / Compositing Artist<br /><b>Tools:</b>
+                Blender, Cycles, Compositor<br /><b>Deliverables:</b> Lighting
+                setup, final grade
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="capstone" class="panel">
+          <div class="card">
+            <h2 style="margin-top: 0">
+              A Day Behind the Badge - Animated Film Showcase | MCO2
+            </h2>
+            <p class="lead">
+              My capstone animated film. A day in the life of Tay - from 05:30
+              AM “Before the Gate Opens” through 9 sequences to the end of the
+              day. I worked across story, character, rigging, lighting, and
+              compositing.
+            </p>
+            <p>
+              <b>My role:</b> 3D Artist - modeling, rigging, lighting,
+              compositing &nbsp;|&nbsp; <b>Tools:</b> Blender 5.0, Rigify,
+              Eevee/Cycles, Cryptomatte / ID Mask<br /><b>Sequences:</b> 9
+              &nbsp;|&nbsp; <b>Lead character:</b> Tay
+            </p>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap">
+              <a class="btn" href="capstone/index.html"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i> Open
+                Separate Capstone Portfolio</a
+              ><a class="btn ghost" href="index.html">Back to Home</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="wrap"
+        style="
+          display: flex;
+          justify-content: space-between;
+          gap: 16px;
+          flex-wrap: wrap;
+        "
+      >
+        <div>
+          <b style="color: #fff">Jhon Lee Marahay</b> - 3D Artist & Multimedia
+          Developer<br />Calbayog City, Samar, Philippines
+        </div>
+        <div>
+          jhonleemarahay@gmail.com • 0926 891 1259<br />©
+          <span id="year"></span> • Available for junior 3D artist / studio
+          roles
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
