@@ -468,3 +468,37 @@ footer {
     aspect-ratio: 16 / 9;
   }
 }
+
+.profile-photo {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  /* Your photo is portrait, so use portrait box */
+  aspect-ratio: 3 / 4;
+  max-height: 420px;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Show face, not top of hair */
+  object-position: center 25%;
+  display: block;
+}
+
+.profile-photo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 40%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
+  pointer-events: none;
+}
+
+.profile-photo-label {
+  z-index: 1;
+}
