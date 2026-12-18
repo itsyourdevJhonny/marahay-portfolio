@@ -68,3 +68,29 @@ if (contactForm) {
     }, 4000);
   });
 }
+
+// ===== VIDEO TAB — Dynamic YouTube loader =====
+// To add a video, just add 1 ID here. No need to copy HTML.
+const YOUTUBE_VIDEOS = [
+  "86mm83dncSU",
+  "TzLUyRwPaA4",
+  "v-VMGw7TyEA",
+  "tMSU0LAavxM",
+  "DpGX7FJZ834",
+  "8l2gFXLZKy8",
+];
+
+const videoGrid = document.getElementById("videoGrid");
+if (videoGrid) {
+  videoGrid.innerHTML = YOUTUBE_VIDEOS.map(
+    (id, i) => `
+    <iframe
+      src="https://www.youtube.com/embed/${id}?rel=0"
+      title="Video ${i + 1}"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  `,
+  ).join("");
+}
